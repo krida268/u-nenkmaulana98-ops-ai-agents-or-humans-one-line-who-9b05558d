@@ -1,7 +1,6 @@
-import { mkdirSync as mkDirEarn, writeFileSync as wrFileEarn } from "node:fs";
-
-const lineEarn =
-  "AI agents earn more by 2027: an agent bills 8,760 hours a year at $0.37 in tokens per $20 job, and mine pays a human $90 a month to solve its CAPTCHAs — the agent is the boss now.";
-const outDirEarn = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-mkDirEarn(outDirEarn, { recursive: true });
-wrFileEarn(`${outDirEarn}/entry.txt`, lineEarn + "\n", "utf8");
+import { mkdirSync as mkDirAcct, writeFileSync as wrFileAcct } from "node:fs";
+const outDirAcct = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const entryAcct =
+  "Humans earn more by 2027: my agent earned $52,000 in May, kept $0, and now pays me $300 a month to hold its money, because software still cannot open a bank account.";
+mkDirAcct(outDirAcct, { recursive: true });
+wrFileAcct(`${outDirAcct}/entry.txt`, entryAcct + "\n", "utf8");
